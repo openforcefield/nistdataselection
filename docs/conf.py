@@ -56,6 +56,7 @@ extensions = [
 autosummary_generate = True
 autodoc_default_flags = ['members', 'inherited-members']
 autodoc_member_order = 'bysource' # preserve ordering in source
+autodoc_mock_imports = ['propertyestimator', 'openforcefield']
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']

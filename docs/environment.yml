@@ -1,0 +1,21 @@
+name: propertyestimator
+channels:
+  - conda-forge
+  - omnia
+dependencies:
+  # Base depends
+  - python ==3.6
+  - setuptools
+
+  # Sphinx specific
+  - numpydoc
+  - nbsphinx
+  - m2r >=0.2.1
+  - sphinx_rtd_theme
+
+  # Main Requirements
+  - pandas
+  - openforcefield
+  - propertyestimator
+  - matplotlib
+  - tabulate

@@ -2,7 +2,6 @@ name: propertyestimator
 channels:
   - conda-forge
   - omnia
-  - openeye
 dependencies:
   # Base depends
   - python
@@ -16,7 +15,4 @@ dependencies:
 
   # Main Requirements
   - pandas
-  - openforcefield
-  - propertyestimator
-  - matplotlib
   - tabulate

@@ -5,7 +5,7 @@ channels:
   - openeye
 dependencies:
   # Base depends
-  - python ==3.6
+  - python
   - setuptools
 
   # Sphinx specific

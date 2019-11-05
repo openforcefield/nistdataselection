@@ -2,6 +2,7 @@ name: propertyestimator
 channels:
   - conda-forge
   - omnia
+  - openeye
 dependencies:
   # Base depends
   - python ==3.6

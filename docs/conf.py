@@ -91,7 +91,7 @@ todo_include_todos = True
 intersphinx_mapping = {
     'python': ('https://docs.python.org/', None),
     'numpy': ('https://docs.scipy.org/doc/numpy/', None),
-    'propertyestimator': ('https://property-estimator.readthedocs.io/en/en/latest/', None),
+    'propertyestimator': ('https://property-estimator.readthedocs.io/en/latest/', None),
 }
 
 
